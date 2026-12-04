@@ -50,16 +50,16 @@ I build **production-grade AI and ML platforms** — the infrastructure, orchest
 
 ## 🚀 Featured Projects
 
-### 🔹 [Flowforge](https://github.com/Vivekune/flowforge)
+### 🔹 [Flowforge](https://github.com/Vivelune/flowforge)
 Event-driven AI workflow orchestration platform. Designed to execute, scale, and monitor multi-step LLM and agent workflows with reliable event processing.
 
-### 🔹 [AI-Observability](https://github.com/Vivekune/ai-observability)
+### 🔹 [AI-Observability](https://github.com/Vivelune/ai-observability)
 Multi-tenant LLM observability platform. Python SDK + Rust API ingestion gateway that captures traces, token usage, and evaluations across AI services.
 
-### 🔹 [Vivekune Business](https://github.com/Vivekune/Vivekune-Business)
+### 🔹 [Vivekune Business](https://github.com/Vivelune/Vivekune-Business)
 Modern production-ready automation workflow builder. Connects AI models, APIs, and services into reliable, observable workflows using cutting-edge technologies.
 
-### 🔹 [Fieldservice-ERP](https://github.com/Vivekune/fieldservice-erp)
+### 🔹 [Fieldservice-ERP](https://github.com/Vivelune/fieldservice-erp)
 Multi-tenant field service ERP with AI-assisted dispatching and invoice generation. Built with Next.js, Prisma, and a Python AI service layer.
 
 ---
